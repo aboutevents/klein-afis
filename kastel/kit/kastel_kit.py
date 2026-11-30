@@ -51,7 +51,9 @@ def fit(text, width, maxsize):
 
 
 def split_b2b(name):
-    return name.replace(' B2B ', '<br>B2B ') if ' B2B ' in name else name
+    if ' B2B ' in name:
+        return name.replace(' B2B ', '<br>B2B ')
+    return name.replace(' + ', '<br>+ ') if ' + ' in name else name
 
 
 def photo_layer(i, shade=0.62):
@@ -178,7 +180,11 @@ def weekly(prog, story):
 
 
 def daily(prog, n, idx, story):
-    names = [n['head']] + n.get('support', [])
+    sups = n.get('support', [])
+    if not story and len(sups) > 3:
+        # yatay + kalabalik kadro: support'lar ikiser ikiser ayni satirda
+        sups = [' · '.join(sups[k:k + 2]) for k in range(0, len(sups), 2)]
+    names = [n['head']] + sups
     rows = []
     has_ph = head_photo(n) is not None
     for j, nm in enumerate(names):
@@ -187,8 +193,12 @@ def daily(prog, n, idx, story):
             size = fit(txt, 888, (110 if j == 0 else 72) if has_ph else (120 if j == 0 else 84))
             rows.append(f'<div style="{COND};font-size:{size}px;line-height:.98;white-space:nowrap;padding:{14 if has_ph else 20}px 0;border-top:2px solid rgba(255,255,255,.25)">{txt}</div>')
         else:
-            size = fit(txt, 520 if has_ph else 760, 84 if j == 0 else 72)
-            rows.append(f'<div style="{COND};font-size:{size}px;line-height:.98;white-space:nowrap;padding:18px 0;border-top:2px solid rgba(255,255,255,.25)">{txt}</div>')
+            # yatay: headliner en ustte buyuk, digerleri altinda satir satir (kalabalik kadroda support'lar ikiser yazilir)
+            txt = nm if j > 0 or len(nm) <= 22 else split_b2b(nm)
+            if j == 0 and '<br>' in txt:
+                txt = txt.replace('<br>', ' ') if fit(txt.replace('<br>', ' '), 1080 if has_ph else 1600, 124) >= 96 else txt
+            size = fit(txt, 1080 if has_ph else 1600, (124 if j == 0 else 64) if has_ph else (140 if j == 0 else 72))
+            rows.append(f'<div style="{COND};font-size:{size}px;line-height:.98;white-space:nowrap;padding:{14 if j else 18}px 0;border-top:2px solid rgba(255,255,255,.25)">{txt}</div>')
     genre = n.get('genre', '')
     if story:
         body = f'<div style="display:flex;flex-direction:column">{"".join(rows)}</div>'
@@ -198,7 +208,7 @@ def daily(prog, n, idx, story):
         bottom = f'<div style="{MONO};font-size:24px">{genre}</div>'
         pad = '48px'
     else:
-        body = f'<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px">{"".join(rows)}</div>'
+        body = f'<div style="display:flex;flex-direction:column">{"".join(rows)}</div>'
         if has_ph:
             body = f'<div style="display:flex;gap:56px;align-items:center">{photo_box(n, "width:470px;height:470px;flex:none")}<div style="flex:1;min-width:0">{body}</div></div>'
         top = f'<div style="display:flex;justify-content:space-between;{MONO};font-size:24px"><div style="color:{RED}">{n["tag"]}</div><div style="opacity:.8">{genre}</div></div>'

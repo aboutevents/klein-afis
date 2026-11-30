@@ -1,0 +1,76 @@
+{
+ "week_dates": "2–5 ARALIK",
+ "week_days": "ÇARŞAMBA, CUMA & CUMARTESİ",
+ "nights": [
+  {
+   "key": "wed",
+   "date": "2 ARALIK ÇARŞAMBA",
+   "tag": "RAVIN PRESENTS X KASTEL",
+   "tag_short": "RAVIN PRESENTS",
+   "head": "ANIL VARDARELİ + BİLGEHAN ÜNVER",
+   "support": [
+    "MILENA FLAMME & NIXX",
+    "ARER B2B ESRA POLAT",
+    "ROBIN ABRAHAMOĞLU B2B METT",
+    "RAMAN BEAT B2B CAN.WAVE"
+   ],
+   "doors": "21:00",
+   "genre": "HOUSE · MELODIC",
+   "ig": {
+    "head": [
+     "bilgehanunver"
+    ],
+    "support": [],
+    "org": [],
+    "other": []
+   }
+  },
+  {
+   "key": "fri",
+   "date": "4 ARALIK CUMA",
+   "tag": "KASTEL",
+   "tag_short": "KASTEL",
+   "head": "MANTHEM",
+   "support": [
+    "MANENDRIA",
+    "UTKU",
+    "YMIR",
+    "FERMAN"
+   ],
+   "doors": "21:00",
+   "genre": "AFRO · HOUSE · MELODIC",
+   "ig": {
+    "head": [],
+    "support": [],
+    "org": [],
+    "other": []
+   }
+  },
+  {
+   "key": "sat",
+   "date": "5 ARALIK CUMARTESİ",
+   "tag": "KASTEL PRESENTS",
+   "tag_short": "KASTEL PRESENTS",
+   "head": "COLLÉ B2B KWEN",
+   "support": [
+    "FAITH",
+    "GKNYLMZ",
+    "AYÇA YILDIZAY"
+   ],
+   "doors": "21:00",
+   "genre": "HOUSE · MELODIC",
+   "photo": "foto/colle_kwen.jpg",
+   "photo_pos": "50% 35%",
+   "ig": {
+    "head": [
+     "colle__official"
+    ],
+    "support": [
+     "aycayildizay"
+    ],
+    "org": [],
+    "other": []
+   }
+  }
+ ]
+}

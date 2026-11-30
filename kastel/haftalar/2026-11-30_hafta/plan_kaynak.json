@@ -1,0 +1,34 @@
+{
+ "weekly": {
+  "file": "haftalik-story.png",
+  "tags": [
+   "bilgehanunver",
+   "colle__official",
+   "kastel_istanbul",
+   "aycayildizay"
+  ]
+ },
+ "events": {
+  "carsamba": {
+   "file": "wed-story.png",
+   "tags": [
+    "bilgehanunver",
+    "kastel_istanbul"
+   ]
+  },
+  "cuma": {
+   "file": "fri-story.png",
+   "tags": [
+    "kastel_istanbul"
+   ]
+  },
+  "cumartesi": {
+   "file": "sat-story.png",
+   "tags": [
+    "colle__official",
+    "kastel_istanbul",
+    "aycayildizay"
+   ]
+  }
+ }
+}
