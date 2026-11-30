@@ -1,0 +1,7 @@
+{
+ "weekly": {"file": "haftalik_dikey.png", "tags": ["peoplelikeus.official", "chrisavantgarde", "phonix.klein", "klein.entertainment", "flexanimamusic"]},
+ "events": {
+  "cuma": {"file": "cuma_dikey.png", "tags": ["peoplelikeus.official", "phonix.klein", "klein.entertainment"]},
+  "cumartesi": {"file": "cumartesi_dikey.png", "tags": ["chrisavantgarde", "phonix.klein", "flexanimamusic", "klein.entertainment"]}
+ }
+}
