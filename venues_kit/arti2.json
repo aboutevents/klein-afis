@@ -1,7 +1,7 @@
 {
  "accent": "#E0413F",
  "venue_title": "ARTI2&#39;DE.",
- "dates": "27–28 KASIM · CUMA &amp; CUMARTESİ",
+ "dates": "4–5 ARALIK · CUMA &amp; CUMARTESİ",
  "logo": "assets/arti2_white.png",
  "logo_w": 110,
  "bg": "assets/arti2_bg.jpg",
@@ -10,30 +10,29 @@
  "foot_r": "@ARTI2ISTANBUL",
  "nights": [
   {
-   "date": "27 KASIM CUMA",
-   "time": "19:30–01:30",
-   "head": "GWEN DE LIEN",
+   "date": "4 ARALIK CUMA",
+   "time": "22:00–04:00",
+   "head": "TONYU",
    "support": [
-    "FLBG · CANMILESS",
-    "THE DREAMER · FATA",
-    "ALCN · JHERO · IBIS · AIZLINES"
+    "METT · BAŞAK MERT",
+    "İPEK TUNÇ · YANA"
    ],
-   "photo": "assets/arti2_gwen.jpg",
-   "pos": "30% 12%",
-   "pos_h": "30% 15%"
+   "photo": "assets/arti2_04.jpg",
+   "pos": "50% 50%",
+   "pos_h": "50% 30%"
   },
   {
-   "date": "28 KASIM CUMARTESİ",
-   "time": "19:30–01:30",
-   "head": "ÖZGÜR BAY",
+   "date": "5 ARALIK CUMARTESİ",
+   "time": "22:00–05:00",
+   "head": "SARUU",
    "support": [
-    "EFECAN SARAL",
-    "OUZ &amp; SARPER",
-    "BAHAR SILI"
+    "FUAT İYİÇALIŞKAN · ADİL MEKİK",
+    "AYBARS BAŞAR &amp; BERFU APAY",
+    "SEDA DİLKİ &amp; MERT GÜLER"
    ],
-   "photo": "assets/arti2_ozgur.jpg",
-   "pos": "45% 20%",
-   "pos_h": "45% 20%"
+   "photo": "assets/arti2_05.jpg",
+   "pos": "50% 50%",
+   "pos_h": "50% 40%"
   }
  ]
 }

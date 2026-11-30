@@ -1,0 +1,7 @@
+{
+ "weekly": {"file": "haftalik_dikey.png", "tags": ["arti2istanbul"]},
+ "events": {
+  "cuma": {"file": "cuma_dikey.png", "tags": ["arti2istanbul"]},
+  "cumartesi": {"file": "cumartesi_dikey.png", "tags": ["arti2istanbul"]}
+ }
+}
