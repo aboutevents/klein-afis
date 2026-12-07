@@ -1,0 +1,7 @@
+{
+ "weekly": {"file": "haftalik_dikey.png", "tags": ["cincityofficial", "avangarttabldot", "phonix.klein", "klein.entertainment", "dg.societyy", "keremtekinalpofficial"]},
+ "events": {
+  "cuma": {"file": "cuma_dikey.png", "tags": ["cincityofficial", "phonix.klein", "klein.entertainment", "keremtekinalpofficial"]},
+  "cumartesi": {"file": "cumartesi_dikey.png", "tags": ["avangarttabldot", "phonix.klein", "dg.societyy", "klein.entertainment"]}
+ }
+}
