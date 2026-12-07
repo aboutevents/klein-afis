@@ -13,6 +13,8 @@ Genel kurallar (kullanıcının kalıcı tercihleri):
 - Türkçe çalış. Marka adı "About Events". İçerikte alkol gösterme. Kullanıcının adını hiçbir içeriğe yazma.
 - Story'lerde DJ'ler ve mekân görünmeden etiketlenir (plan.json "tags"); afişin üstüne @isim/çıkartma/link konmaz (API link çıkartmasını desteklemez). "BU GECE" etiketi koyma.
 
+> ⛔ 7 Aralık 2026: IZAKA ile çalışma BİTTİ (kullanıcı kararı). Izaka için afiş/plan HAZIRLAMA, izaka/haftalar altına yeni klasör açma; aşağıdaki IZAKA bölümü yalnız arşiv.
+
 ## ⚠️ GÜNCEL KURAL (24 Kasım 2026) — aşağıdaki eski takvimlerin YERİNE GEÇER
 Kapsam: **Klein Phönix, Kastel, Izaka, ARTI2** — hepsi About Events Instagram hesabından story.
 Hazırlık günü: **her Pazartesi sabahı** (zamanlanmış görev ~06:40 İstanbul). O haftanın (Pazartesi–Pazar) afişlerini hazırla,

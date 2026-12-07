@@ -6,8 +6,6 @@ on:
     - cron: "50 7 * * *"
     # 09:50 UTC = 12:50 İstanbul (Pzt–Cmt) → Kastel (kastel/haftalar/). Story ~13:00'te düşer.
     - cron: "50 9 * * 1-6"
-    # 11:50 UTC = 14:50 İstanbul (Pzt–Cmt) → Izaka (izaka/haftalar/). Story ~15:00'te düşer.
-    - cron: "50 11 * * 1-6"
     # 13:50 UTC = 16:50 İstanbul (Pzt–Cmt) → ARTI2 (arti2/haftalar/). Story ~17:00'de düşer.
     - cron: "50 13 * * 1-6"
   workflow_dispatch:
@@ -55,7 +53,6 @@ jobs:
         run: |
           case "$SCHED" in
             "50 9 * * 1-6")  BASE=kastel/haftalar ;;
-            "50 11 * * 1-6") BASE=izaka/haftalar ;;
             "50 13 * * 1-6") BASE=arti2/haftalar ;;
             "50 7 * * *")    BASE=haftalar ;;
             *) case "$HESAP" in
