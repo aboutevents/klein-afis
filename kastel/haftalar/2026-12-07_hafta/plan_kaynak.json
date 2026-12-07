@@ -1,0 +1,48 @@
+{
+ "weekly": {
+  "file": "haftalik-story.png",
+  "tags": [
+   "gwendelienmusic",
+   "township_rebellion",
+   "volkangndz",
+   "kastel_istanbul",
+   "execore.ofc",
+   "myra.sound",
+   "jhero.music",
+   "aizlines",
+   "mehmettibiss",
+   "aslikose",
+   "klawinmusic"
+  ]
+ },
+ "events": {
+  "carsamba": {
+   "file": "wed-story.png",
+   "tags": [
+    "gwendelienmusic",
+    "kastel_istanbul",
+    "execore.ofc",
+    "myra.sound",
+    "jhero.music",
+    "aizlines",
+    "mehmettibiss"
+   ]
+  },
+  "cuma": {
+   "file": "fri-story.png",
+   "tags": [
+    "township_rebellion",
+    "kastel_istanbul"
+   ]
+  },
+  "cumartesi": {
+   "file": "sat-story.png",
+   "tags": [
+    "volkangndz",
+    "kastel_istanbul",
+    "aslikose",
+    "klawinmusic"
+   ]
+  }
+ }
+}

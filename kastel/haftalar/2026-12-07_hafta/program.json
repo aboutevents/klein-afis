@@ -1,0 +1,86 @@
+{
+ "week_dates": "9–12 ARALIK",
+ "week_days": "ÇARŞAMBA, CUMA & CUMARTESİ",
+ "nights": [
+  {
+   "key": "wed",
+   "date": "9 ARALIK ÇARŞAMBA",
+   "tag": "CENTRUM PRESENTS",
+   "tag_short": "CENTRUM PRESENTS",
+   "head": "GWEN DE LIEN",
+   "support": [
+    "EXECORE · MYRA - RA",
+    "JHERO · THIS CO",
+    "AIZLINES · IBIS"
+   ],
+   "doors": "21:00",
+   "genre": "HOUSE · MELODIC",
+   "photo": "foto/gwen_de_lien.jpg",
+   "photo_pos": "50% 15%",
+   "ig": {
+    "head": [
+     "gwendelienmusic"
+    ],
+    "support": [
+     "execore.ofc",
+     "myra.sound",
+     "jhero.music",
+     "aizlines",
+     "mehmettibiss"
+    ],
+    "org": [],
+    "other": []
+   }
+  },
+  {
+   "key": "fri",
+   "date": "11 ARALIK CUMA",
+   "tag": "NIGHTLINE X ASTRONOMIA X KASTEL",
+   "tag_short": "NIGHTLINE X ASTRONOMIA",
+   "head": "TOWNSHIP REBELLION",
+   "support": [
+    "ESRENA",
+    "FULLERS"
+   ],
+   "doors": "21:00",
+   "genre": "HOUSE · MELODIC · TECHNO",
+   "photo": "foto/township_rebellion.jpg",
+   "photo_pos": "50% 25%",
+   "ig": {
+    "head": [
+     "township_rebellion"
+    ],
+    "support": [],
+    "org": [],
+    "other": []
+   }
+  },
+  {
+   "key": "sat",
+   "date": "12 ARALIK CUMARTESİ",
+   "tag": "KLUBNIGHTSERIES 134",
+   "tag_short": "KLUBNIGHTSERIES 134",
+   "head": "VOLKAN GÜNDÜZ",
+   "support": [
+    "ASLI KÖSE",
+    "KLAWIN",
+    "THE BOOGIE SISTERS"
+   ],
+   "doors": "21:00",
+   "genre": "HOUSE · MELODIC",
+   "photo": "foto/volkan_gunduz.jpg",
+   "photo_pos": "50% 25%",
+   "ig": {
+    "head": [
+     "volkangndz"
+    ],
+    "support": [
+     "aslikose",
+     "klawinmusic"
+    ],
+    "org": [],
+    "other": []
+   }
+  }
+ ]
+}
