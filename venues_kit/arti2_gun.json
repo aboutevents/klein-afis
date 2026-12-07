@@ -10,17 +10,17 @@
  "foot_r": "@ARTI2ISTANBUL",
  "nights": [
   {
-   "date": "28 KASIM CUMARTESİ",
-   "time": "19:30–01:30",
-   "head": "ÖZGÜR BAY",
+   "date": "12 ARALIK CUMARTESİ",
+   "time": "22:00–04:00",
+   "head": "BAFFI BIANCHI",
    "support": [
-    "EFECAN SARAL",
-    "OUZ &amp; SARPER",
-    "BAHAR SILI"
+    "CEYCEY · CORN &amp; COTTON",
+    "SET BADGERS",
+    "GOLDEN GROOVE &amp; CREW"
    ],
-   "photo": "assets/arti2_ozgur.jpg",
-   "pos": "45% 20%",
-   "pos_h": "45% 20%",
+   "photo": "assets/arti2_12.jpg",
+   "pos": "50% 40%",
+   "pos_h": "50% 45%",
    "sup_size": 24
   }
  ],

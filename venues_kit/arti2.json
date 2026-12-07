@@ -1,7 +1,7 @@
 {
  "accent": "#E0413F",
  "venue_title": "ARTI2&#39;DE.",
- "dates": "4–5 ARALIK · CUMA &amp; CUMARTESİ",
+ "dates": "11–12 ARALIK · CUMA &amp; CUMARTESİ",
  "logo": "assets/arti2_white.png",
  "logo_w": 110,
  "bg": "assets/arti2_bg.jpg",
@@ -10,29 +10,30 @@
  "foot_r": "@ARTI2ISTANBUL",
  "nights": [
   {
-   "date": "4 ARALIK CUMA",
-   "time": "22:00–04:00",
-   "head": "TONYU",
+   "date": "11 ARALIK CUMA",
+   "time": "22:00–05:00",
+   "head": "SAM SPARACIO",
    "support": [
-    "METT · BAŞAK MERT",
-    "İPEK TUNÇ · YANA"
+    "ANVETTA · YUNUS KASARCI",
+    "CANER GENC · TALHA ALTINDAG",
+    "JEMIYET"
    ],
-   "photo": "assets/arti2_04.jpg",
-   "pos": "50% 50%",
-   "pos_h": "50% 30%"
+   "photo": "assets/arti2_11.jpg",
+   "pos": "30% 50%",
+   "pos_h": "30% 50%"
   },
   {
-   "date": "5 ARALIK CUMARTESİ",
-   "time": "22:00–05:00",
-   "head": "SARUU",
+   "date": "12 ARALIK CUMARTESİ",
+   "time": "22:00–04:00",
+   "head": "BAFFI BIANCHI",
    "support": [
-    "FUAT İYİÇALIŞKAN · ADİL MEKİK",
-    "AYBARS BAŞAR &amp; BERFU APAY",
-    "SEDA DİLKİ &amp; MERT GÜLER"
+    "CEYCEY · CORN &amp; COTTON",
+    "SET BADGERS",
+    "GOLDEN GROOVE &amp; CREW"
    ],
-   "photo": "assets/arti2_05.jpg",
-   "pos": "50% 50%",
-   "pos_h": "50% 40%"
+   "photo": "assets/arti2_12.jpg",
+   "pos": "50% 40%",
+   "pos_h": "50% 45%"
   }
  ]
 }
