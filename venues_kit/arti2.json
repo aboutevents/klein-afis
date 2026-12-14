@@ -1,7 +1,7 @@
 {
  "accent": "#E0413F",
  "venue_title": "ARTI2&#39;DE.",
- "dates": "11–12 ARALIK · CUMA &amp; CUMARTESİ",
+ "dates": "18–19 ARALIK · CUMA &amp; CUMARTESİ",
  "logo": "assets/arti2_white.png",
  "logo_w": 110,
  "bg": "assets/arti2_bg.jpg",
@@ -10,30 +10,26 @@
  "foot_r": "@ARTI2ISTANBUL",
  "nights": [
   {
-   "date": "11 ARALIK CUMA",
-   "time": "22:00–05:00",
-   "head": "SAM SPARACIO",
+   "date": "18 ARALIK CUMA",
+   "time": "KAPI 20:30",
+   "head": "MERT ZEYBEKCİ",
    "support": [
-    "ANVETTA · YUNUS KASARCI",
-    "CANER GENC · TALHA ALTINDAG",
-    "JEMIYET"
+    "MIXLAB PRESENTS"
    ],
-   "photo": "assets/arti2_11.jpg",
-   "pos": "30% 50%",
-   "pos_h": "30% 50%"
+   "photo": "assets/arti2_27.jpg",
+   "pos": "50% 40%",
+   "pos_h": "50% 40%"
   },
   {
-   "date": "12 ARALIK CUMARTESİ",
-   "time": "22:00–04:00",
-   "head": "BAFFI BIANCHI",
+   "date": "19 ARALIK CUMARTESİ",
+   "time": "KAPI 20:30",
+   "head": "MURAT UNCUOĞLU",
    "support": [
-    "CEYCEY · CORN &amp; COTTON",
-    "SET BADGERS",
-    "GOLDEN GROOVE &amp; CREW"
+    "+2 SELECTED SESSIONS #001"
    ],
-   "photo": "assets/arti2_12.jpg",
-   "pos": "50% 40%",
-   "pos_h": "50% 45%"
+   "photo": "assets/arti2_murat.jpg",
+   "pos": "50% 25%",
+   "pos_h": "50% 25%"
   }
  ]
 }

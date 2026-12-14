@@ -1,0 +1,27 @@
+{
+ "accent": "#E0413F",
+ "venue_title": "ARTI2&#39;DE.",
+ "dates": "18 ARALIK CUMA · KAPI 20:30",
+ "logo": "assets/arti2_white.png",
+ "logo_w": 110,
+ "bg": "assets/arti2_bg.jpg",
+ "bg_pos": "50% 40%",
+ "foot_l": "ARTI2 · ŞİŞLİ",
+ "foot_r": "@ARTI2ISTANBUL",
+ "nights": [
+  {
+   "date": "18 ARALIK CUMA",
+   "time": "KAPI 20:30",
+   "head": "MERT ZEYBEKCİ",
+   "support": [
+    "MIXLAB PRESENTS"
+   ],
+   "photo": "assets/arti2_27.jpg",
+   "pos": "50% 40%",
+   "pos_h": "50% 40%",
+   "sup_size": 24
+  }
+ ],
+ "kicker": "BU CUMA",
+ "max_head": 120
+}

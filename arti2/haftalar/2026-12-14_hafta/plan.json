@@ -1,0 +1,55 @@
+{
+ "pazartesi": [
+  {
+   "file": "haftalik_dikey.png",
+   "tags": [
+    "muncu",
+    "arti2istanbul"
+   ]
+  }
+ ],
+ "sali": [
+  {
+   "file": "haftalik_dikey.png",
+   "tags": [
+    "muncu",
+    "arti2istanbul"
+   ]
+  }
+ ],
+ "carsamba": [
+  {
+   "file": "haftalik_dikey.png",
+   "tags": [
+    "muncu",
+    "arti2istanbul"
+   ]
+  }
+ ],
+ "persembe": [
+  {
+   "file": "haftalik_dikey.png",
+   "tags": [
+    "muncu",
+    "arti2istanbul"
+   ]
+  }
+ ],
+ "cuma": [
+  {
+   "file": "cuma_dikey.png",
+   "tags": [
+    "arti2istanbul"
+   ]
+  }
+ ],
+ "cumartesi": [
+  {
+   "file": "cumartesi_dikey.png",
+   "tags": [
+    "muncu",
+    "arti2istanbul"
+   ]
+  }
+ ]
+}
