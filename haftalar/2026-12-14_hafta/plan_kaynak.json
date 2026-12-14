@@ -1,0 +1,7 @@
+{
+ "weekly": {"file": "haftalik_dikey.png", "tags": ["enricosangiuliano", "ntomusic", "phonix.klein", "klein.entertainment", "wearebloomtr", "alive.projects", "procombo"]},
+ "events": {
+  "cuma": {"file": "cuma_dikey.png", "tags": ["enricosangiuliano", "phonix.klein", "klein.entertainment", "wearebloomtr", "procombo"]},
+  "cumartesi": {"file": "cumartesi_dikey.png", "tags": ["ntomusic", "phonix.klein", "alive.projects", "klein.entertainment"]}
+ }
+}
