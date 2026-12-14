@@ -1,0 +1,38 @@
+{
+ "weekly": {
+  "file": "haftalik-story.png",
+  "tags": [
+   "aerea000",
+   "aliefedinc",
+   "kastel_istanbul",
+   "nonstopstechno",
+   "berreddj",
+   "doe._____",
+   "6aliz9",
+   "amirali.zandesh",
+   "denizsenyer"
+  ]
+ },
+ "events": {
+  "cuma": {
+   "file": "fri-story.png",
+   "tags": [
+    "aerea000",
+    "kastel_istanbul",
+    "nonstopstechno",
+    "berreddj",
+    "doe._____",
+    "6aliz9",
+    "amirali.zandesh"
+   ]
+  },
+  "cumartesi": {
+   "file": "sat-story.png",
+   "tags": [
+    "aliefedinc",
+    "kastel_istanbul",
+    "denizsenyer"
+   ]
+  }
+ }
+}

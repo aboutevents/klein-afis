@@ -1,0 +1,61 @@
+{
+ "week_dates": "18–19 ARALIK",
+ "week_days": "CUMA & CUMARTESİ",
+ "nights": [
+  {
+   "key": "fri",
+   "date": "18 ARALIK CUMA",
+   "tag": "NONSTOP TECHNO PRESENTS",
+   "tag_short": "NONSTOP TECHNO",
+   "head": "AEREA (LIVE)",
+   "support": [
+    "BERRED · DOE",
+    "ALIZ · ZANDESH"
+   ],
+   "doors": "22:00",
+   "genre": "TECHNO · LIVE",
+   "photo": "foto/aerea.jpg",
+   "photo_pos": "50% 30%",
+   "ig": {
+    "head": [
+     "aerea000"
+    ],
+    "support": [
+     "berreddj",
+     "doe._____",
+     "6aliz9",
+     "amirali.zandesh"
+    ],
+    "org": [
+     "nonstopstechno"
+    ],
+    "other": []
+   }
+  },
+  {
+   "key": "sat",
+   "date": "19 ARALIK CUMARTESİ",
+   "tag": "KASTEL MAINSTAGE",
+   "tag_short": "KASTEL MAINSTAGE",
+   "head": "ALİ EFE DİNÇ",
+   "support": [
+    "VR:SL · DENİZ SENYER",
+    "FROMHER · EMİREFE"
+   ],
+   "doors": "21:00",
+   "genre": "HOUSE · MELODIC",
+   "photo": "foto/ali_efe_dinc.jpg",
+   "photo_pos": "50% 30%",
+   "ig": {
+    "head": [
+     "aliefedinc"
+    ],
+    "support": [
+     "denizsenyer"
+    ],
+    "org": [],
+    "other": []
+   }
+  }
+ ]
+}
