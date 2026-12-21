@@ -1,7 +1,7 @@
 {
  "accent": "#E0413F",
  "venue_title": "ARTI2&#39;DE.",
- "dates": "19 ARALIK CUMARTESİ · KAPI 20:30",
+ "dates": "26 ARALIK CUMARTESİ · KAPI 20:30",
  "logo": "assets/arti2_white.png",
  "logo_w": 110,
  "bg": "assets/arti2_bg.jpg",
@@ -10,13 +10,14 @@
  "foot_r": "@ARTI2ISTANBUL",
  "nights": [
   {
-   "date": "19 ARALIK CUMARTESİ",
+   "date": "26 ARALIK CUMARTESİ",
    "time": "KAPI 20:30",
-   "head": "MURAT UNCUOĞLU",
+   "head": "ENIS COBAN",
    "support": [
-    "+2 SELECTED SESSIONS #001"
+    "LAD · YAKABO · SILA",
+    "CAN B2B BAHAR · MERT B2B DCN"
    ],
-   "photo": "assets/arti2_murat.jpg",
+   "photo": "assets/arti2_enis.jpg",
    "pos": "50% 25%",
    "pos_h": "50% 25%",
    "sup_size": 24
