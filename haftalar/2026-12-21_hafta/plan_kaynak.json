@@ -1,0 +1,7 @@
+{
+ "weekly": {"file": "haftalik_dikey.png", "tags": ["b3yzamusic", "rbor__", "phonix.klein", "klein.entertainment", "starlightprojecttr", "ledicannit"]},
+ "events": {
+  "cuma": {"file": "cuma_dikey.png", "tags": ["b3yzamusic", "phonix.klein", "klein.entertainment", "starlightprojecttr", "ledicannit"]},
+  "cumartesi": {"file": "cumartesi_dikey.png", "tags": ["rbor__", "phonix.klein", "klein.entertainment"]}
+ }
+}
