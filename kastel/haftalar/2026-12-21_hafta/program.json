@@ -1,0 +1,55 @@
+{
+ "week_dates": "25–26 ARALIK",
+ "week_days": "CUMA & CUMARTESİ",
+ "nights": [
+  {
+   "key": "fri",
+   "date": "25 ARALIK CUMA",
+   "tag": "KLUBNIGHTSERIES 140",
+   "tag_short": "KASTEL MAINSTAGE",
+   "head": "BATU (TR)",
+   "support": [
+    "EREN YILDIZ · DENİZ TEKİN",
+    "MANENDRIA"
+   ],
+   "doors": "21:00",
+   "genre": "HOUSE · MELODIC",
+   "photo": "foto/batu.jpg",
+   "photo_pos": "50% 20%",
+   "ig": {
+    "head": [
+     "batu.ofc"
+    ],
+    "support": [
+     "erenyildiz_official",
+     "bendeniztekin"
+    ],
+    "org": [],
+    "other": []
+   }
+  },
+  {
+   "key": "sat",
+   "date": "26 ARALIK CUMARTESİ",
+   "tag": "KLUBNIGHTSERIES 141",
+   "tag_short": "KASTEL MAINSTAGE",
+   "head": "ALICAN",
+   "support": [
+    "MANTHEM · JAFFER",
+    "MANENDRIA · EMİR EFE"
+   ],
+   "doors": "21:00",
+   "genre": "HOUSE · MELODIC",
+   "photo": "foto/alican.jpg",
+   "photo_pos": "50% 25%",
+   "ig": {
+    "head": [
+     "alicany"
+    ],
+    "support": [],
+    "org": [],
+    "other": []
+   }
+  }
+ ]
+}

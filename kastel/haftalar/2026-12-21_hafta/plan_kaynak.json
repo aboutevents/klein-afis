@@ -1,0 +1,7 @@
+{
+ "weekly": {"file": "haftalik-story.png", "tags": ["batu.ofc", "alicany", "kastel_istanbul", "erenyildiz_official", "bendeniztekin"]},
+ "events": {
+  "cuma": {"file": "fri-story.png", "tags": ["batu.ofc", "kastel_istanbul", "erenyildiz_official", "bendeniztekin"]},
+  "cumartesi": {"file": "sat-story.png", "tags": ["alicany", "kastel_istanbul"]}
+ }
+}
