@@ -1,0 +1,38 @@
+{
+ "pazartesi": [
+  {
+   "file": "haftalik_dikey.png",
+   "tags": [
+    "emreisiyel",
+    "arti2istanbul"
+   ]
+  }
+ ],
+ "sali": [
+  {
+   "file": "haftalik_dikey.png",
+   "tags": [
+    "emreisiyel",
+    "arti2istanbul"
+   ]
+  }
+ ],
+ "carsamba": [
+  {
+   "file": "haftalik_dikey.png",
+   "tags": [
+    "emreisiyel",
+    "arti2istanbul"
+   ]
+  }
+ ],
+ "persembe": [
+  {
+   "file": "persembe_dikey.png",
+   "tags": [
+    "emreisiyel",
+    "arti2istanbul"
+   ]
+  }
+ ]
+}

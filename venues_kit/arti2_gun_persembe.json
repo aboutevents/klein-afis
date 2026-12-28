@@ -1,0 +1,28 @@
+{
+ "accent": "#E0413F",
+ "venue_title": "ARTI2&#39;DE.",
+ "dates": "31 ARALIK PERŞEMBE · KAPI 22:00",
+ "logo": "assets/arti2_white.png",
+ "logo_w": 110,
+ "bg": "assets/arti2_bg.jpg",
+ "bg_pos": "50% 40%",
+ "foot_l": "ARTI2 · ŞİŞLİ",
+ "foot_r": "@ARTI2ISTANBUL",
+ "nights": [
+  {
+   "date": "31 ARALIK PERŞEMBE",
+   "time": "KAPI 22:00",
+   "head": "EMRE ISIYEL",
+   "support": [
+    "ERHUN ER · UMUT KURU",
+    "YILBAŞI GECESİ"
+   ],
+   "photo": "assets/arti2_emre.jpg",
+   "pos": "50% 30%",
+   "pos_h": "50% 30%",
+   "sup_size": 24
+  }
+ ],
+ "kicker": "BU PERŞEMBE",
+ "max_head": 120
+}
