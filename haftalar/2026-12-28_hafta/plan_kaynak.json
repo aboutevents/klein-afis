@@ -1,0 +1,7 @@
+{
+ "weekly": {"file": "haftalik_dikey.png", "tags": ["rafaelcerato_ofc", "phonix.klein", "klein.entertainment", "alive.projects", "blackbatu_ofc", "triart_music"]},
+ "events": {
+  "persembe": {"file": "persembe_dikey.png", "tags": ["rafaelcerato_ofc", "phonix.klein", "klein.entertainment", "alive.projects", "blackbatu_ofc", "triart_music"]},
+  "cumartesi": {"file": "cumartesi_dikey.png", "tags": ["phonix.klein", "klein.entertainment"]}
+ }
+}
