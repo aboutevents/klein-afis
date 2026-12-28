@@ -1,0 +1,33 @@
+{
+ "week_dates": "31 ARALIK",
+ "week_days": "PERŞEMBE · YILBAŞI",
+ "nights": [
+  {
+   "key": "thu",
+   "date": "31 ARALIK PERŞEMBE",
+   "tag": "NEW YEAR'S EVE 2027",
+   "tag_short": "MAIN STAGE + ROOFTOP",
+   "head": "VOLKAN GUNDUZ",
+   "support": [
+    "MANTHEM · YMIR",
+    "MANENDRIA",
+    "ROOFTOP · BAHADIR ELIK",
+    "BAGI · OZZI"
+   ],
+   "doors": "21:00",
+   "genre": "HOUSE · TECH HOUSE · INDIE",
+   "photo": "foto/volkan_gunduz.jpg",
+   "photo_pos": "50% 30%",
+   "ig": {
+    "head": [
+     "volkangndz"
+    ],
+    "support": [
+     "itsbagii_"
+    ],
+    "org": [],
+    "other": []
+   }
+  }
+ ]
+}
